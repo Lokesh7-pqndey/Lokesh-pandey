@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-neon: #CBFB5E;
+}
+
+/* Custom styles for high-impact typography elements */
+.text-display-giant {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.82;
+  text-transform: uppercase;
+}
+
+/* Decorative dot grid pattern overlay */
+.dot-grid-bg {
+  background-image: radial-gradient(rgba(203, 251, 94, 0.032) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
